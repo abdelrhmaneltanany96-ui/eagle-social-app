@@ -1,75 +1,158 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🦅 Eagle — Social App
 
-Currently, two official plugins are available:
+**Connect. Share. Engage.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A modern social media application built with React,
+TypeScript, and a scalable service-based architecture.
 
-## React Compiler
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Version](https://img.shields.io/badge/Version-0.1.0-8B5CF6?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📖 Overview
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Eagle is a modern social media application focused on
+delivering a clean user experience, responsive interfaces,
+and maintainable front-end architecture.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The project is actively developed through incremental
+milestones and feature-based Git workflows.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## ✨ Current Features
 
+- User Registration & Login
+- Token-Based Authentication
+- Protected & Guest Routes
+- Form Validation with React Hook Form & Zod
+- Light & Dark Mode
+- Responsive Application Layouts
+- Logout Functionality
+- Custom Toast Notifications
+- Loading & 404 Pages
+- OOP-Based API Service Layer
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | User Interface |
+| TypeScript | Type Safety |
+| Vite | Build Tool |
+| Tailwind CSS | Styling |
+| HeroUI v2 | UI Components |
+| React Router | Navigation |
+| Axios | API Communication |
+| React Hook Form | Form Management |
+| Zod | Schema Validation |
+| Git & GitHub | Version Control |
+
+## 🏗️ Architecture
+
+The project follows a modular architecture with
+separation of concerns between UI components,
+validation, routing, and API services.
+
+The API service layer uses object-oriented programming
+principles, including inheritance and encapsulation,
+to provide reusable API methods.
+
+## 📂 Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── helpers/
+├── icons/
+├── layouts/
+├── pages/
+├── protectedRoutes/
+├── schemas/
+├── services/
+│   ├── api.service.ts
+│   └── auth.service.ts
+├── App.tsx
+├── main.tsx
+└── index.css
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Clone the repository
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/abdelrhmaneltanany96-ui/eagle-social-app.git
 ```
+
+### Navigate to the project
+
+```bash
+cd eagle-social-app
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+## 🗺️ Development Roadmap
+
+- [x] Project Initialization
+- [x] Branding & UI Foundation
+- [x] Light & Dark Mode
+- [x] Authentication System
+- [x] Protected & Guest Routes
+- [x] API Service Architecture
+- [ ] Dynamic Social Feed
+- [ ] Create, Edit & Delete Posts
+- [ ] Likes & Comments
+- [ ] Replies
+- [ ] User Profiles
+- [ ] Follow System
+- [ ] Bookmarks
+- [ ] Notifications
+- [ ] Production Deployment
+
+## 📦 Version History
+
+| Version | Milestone | Status |
+|---|---|---|
+| v0.1.0 | Authentication & Core Architecture | Completed |
+| v0.2.0 | Feed & Posts | Upcoming |
+| v0.3.0 | Likes, Comments & Replies | Planned |
+| v0.4.0 | User Profiles | Planned |
+| v1.0.0 | First Stable Release | Planned |
+
+---
+
+<div align="center">
+
+### 🦅 Eagle
+
+Built with passion, clean code, and continuous improvement.
+
+**Currently under active development.**
+
+</div>
