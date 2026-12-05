@@ -14,18 +14,26 @@ import ThemeToggle from "./ThemeToggle";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import EagleLogo from "../assets/eagle-logo.svg";
 
+import { useContext } from "react";
+import { AuthContext } from "../context/AuthContext";
+
 export default function Navbar() {
+
+
+
   const { pathname } = useLocation();
 
-  // Temporary user data
-  const username = "Ahmed";
+
 
   const navigate = useNavigate();
 
   function handleLogout() {
-    localStorage.removeItem("token");
-    navigate("/auth/signin");
+    auth?.setToken(null);
   }
+
+  const auth = useContext(AuthContext);
+
+  const user = auth?.user;
 
   return (
     <HerouiNavbar
@@ -88,33 +96,58 @@ export default function Navbar() {
             <DropdownTrigger>
               <Avatar
                 as="button"
-                name={username.charAt(0).toUpperCase()}
-                color="primary"
+                src={user?.photo}
+                name={user?.name}
                 size="sm"
-                className="cursor-pointer transition-transform"
+                className="transition-transform"
               />
             </DropdownTrigger>
 
-            <DropdownMenu aria-label="User Actions" variant="flat">
+            <DropdownMenu aria-label="Profile Actions" variant="flat">
+
+
+              <DropdownItem
+                key="user-info"
+                className="h-20 gap-2"
+                isReadOnly
+                showDivider
+              >
+                <p className="text-xs text-default-500">
+                  Signed in as
+                </p>
+
+                <p className="font-semibold">
+                  {user?.name}
+                </p>
+
+                <p className="text-xs text-default-500">
+                  {user?.email}
+                </p>
+              </DropdownItem>
+
 
               <DropdownItem
                 key="profile"
+                showDivider
                 onPress={() => navigate("/profile")}
               >
                 My Profile
               </DropdownItem>
 
+
               <DropdownItem
                 key="logout"
                 color="danger"
                 className="text-danger"
-                showDivider={false}
                 onPress={handleLogout}
               >
                 Log Out
               </DropdownItem>
 
             </DropdownMenu>
+
+
+
           </Dropdown>
         </NavbarItem>
       </NavbarContent>

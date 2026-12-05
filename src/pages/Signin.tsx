@@ -4,7 +4,7 @@ import {
   Button,
   addToast
 } from "@heroui/react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { EyeFilledIcon } from "../icons/EyeFilledIcon";
 import { EyeSlashFilledIcon } from "../icons/EyeSlashFilledIcon";
 import { useState } from "react";
@@ -12,6 +12,13 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { schema } from "../schemas/SignInSchema";
 import { AuthService } from "../services/auth.service";
+
+import { useContext } from "react";
+import { AuthContext } from "../context/AuthContext";
+
+import type { z } from "zod";
+
+type SignInData = z.infer<typeof schema>;
 
 
 export default function Signin() {
@@ -25,9 +32,9 @@ export default function Signin() {
     { resolver: zodResolver(schema) }
   );
 
-  const navigate = useNavigate();
+  const auth = useContext(AuthContext);
 
-  function handleSignIn(data: any) {
+  function handleSignIn(data: SignInData) {
 
     setIsLoading(true);
 
@@ -42,8 +49,7 @@ export default function Signin() {
             icon: "text-success",
           },
         });
-        localStorage.setItem("token", res.data.data.token);
-        navigate("/");
+        auth?.setToken(res.data.data.token);
       }).catch((err) => {
         if (err.response) {
           addToast({
