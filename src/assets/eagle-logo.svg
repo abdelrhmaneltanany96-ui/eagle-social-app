@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 120">
+
+  <defs>
+    <linearGradient id="eagleGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF0080"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#009DFF"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    fill="url(#eagleGradient)"
+    d="M12 53
+       C22 13 77 8 94 38
+       C109 39 116 48 108 62
+       C101 50 85 54 75 64
+       C59 79 61 98 80 110
+       C44 108 27 84 42 59
+       C29 65 22 75 20 88
+       C9 75 8 63 12 53Z"
+  />
+
+  <path
+    fill="#09070F"
+    d="M66 35 Q81 29 91 40 Q77 43 66 35Z"
+  />
+
+</svg>

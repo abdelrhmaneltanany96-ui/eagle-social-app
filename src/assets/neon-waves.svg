@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1440 1000"
+     preserveAspectRatio="xMidYMid slice">
+
+  <defs>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF0080"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#009DFF"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="1000" fill="#05030D"/>
+
+  <g fill="none" stroke="url(#wave)">
+
+    <path
+      d="M-200 100 C400 800 900 -200 1640 500"
+      stroke-width="100"
+      opacity=".45"
+      filter="url(#glow)"
+    />
+
+    <path
+      d="M-200 100 C400 800 900 -200 1640 500"
+      stroke-width="4"
+    />
+
+    <path
+      d="M-200 160 C400 860 900 -140 1640 560"
+      stroke-width="2"
+      opacity=".6"
+    />
+
+    <path
+      d="M-200 220 C400 920 900 -80 1640 620"
+      stroke-width="2"
+      opacity=".3"
+    />
+
+    <path
+      d="M-200 950 C500 200 900 1400 1640 650"
+      stroke-width="100"
+      opacity=".5"
+      filter="url(#glow)"
+    />
+
+    <path
+      d="M-200 950 C500 200 900 1400 1640 650"
+      stroke-width="4"
+    />
+
+  </g>
+</svg>

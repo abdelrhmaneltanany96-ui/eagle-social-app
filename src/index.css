@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@plugin "./hero.ts";
+
+@source "../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+
+@custom-variant dark (&:is(.dark, .dark *));
+
+
+/* =========================
+   Eagle Design Tokens
+========================= */
+
+@theme {
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Playfair Display", serif;
+
+  --color-eagle-pink: #ff0080;
+  --color-eagle-purple: #7c3aed;
+  --color-eagle-blue: #009dff;
+}
+
+
+/* =========================
+   Light Theme
+========================= */
+
+:root {
+  color-scheme: light;
+
+  --eagle-bg: #f8f8fc;
+  --eagle-surface: #ffffff;
+  --eagle-text: #09090b;
+  --eagle-muted: #71717a;
+  --eagle-border: #e4e4e7;
+  --eagle-input: #f4f4f5;
+  --eagle-button: #09090b;
+  --eagle-button-text: #ffffff;
+
+  --eagle-gradient: linear-gradient(
+    135deg,
+    #ff0080,
+    #7c3aed,
+    #009dff
+  );
+}
+
+
+/* =========================
+   Dark Theme
+========================= */
+
+.dark {
+  color-scheme: dark;
+
+  --eagle-bg: #09070f;
+  --eagle-surface: #110e1b;
+  --eagle-text: #fafafa;
+  --eagle-muted: #a1a1aa;
+  --eagle-border: #292438;
+  --eagle-input: #1c182b;
+  --eagle-button: #ffffff;
+  --eagle-button-text: #09090b;
+}
+
+
+/* =========================
+   Global Styles
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  font-family: var(--font-body);
+  background-color: var(--eagle-bg);
+  color: var(--eagle-text);
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
